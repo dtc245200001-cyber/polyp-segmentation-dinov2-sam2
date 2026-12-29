@@ -1,0 +1,32 @@
+{
+  "Val (171)": {
+    "n_images": 171,
+    "mDice": 94.66,
+    "mIoU": 90.28
+  },
+  "Kvasir": {
+    "n_images": 100,
+    "mDice": 93.9,
+    "mIoU": 89.09
+  },
+  "CVC-ClinicDB": {
+    "n_images": 62,
+    "mDice": 94.26,
+    "mIoU": 89.26
+  },
+  "CVC-300": {
+    "n_images": 60,
+    "mDice": 93.49,
+    "mIoU": 87.94
+  },
+  "CVC-ColonDB": {
+    "n_images": 380,
+    "mDice": 92.19,
+    "mIoU": 85.96
+  },
+  "ETIS-LaribPolypDB": {
+    "n_images": 196,
+    "mDice": 93.32,
+    "mIoU": 87.82
+  }
+}

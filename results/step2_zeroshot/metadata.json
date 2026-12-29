@@ -1,0 +1,16 @@
+{
+  "experiment": "Step 2 - SAM 2 Zero-shot + GT Box (Upper Bound)",
+  "saved_at": "2026-12-29 07:39:18 UTC",
+  "model_checkpoint": "sam2.1_hiera_small.pt",
+  "model_config": "configs/sam2.1/sam2.1_hiera_s.yaml",
+  "min_area_frac": 0.0005,
+  "multimask_output": false,
+  "autocast_dtype": "bfloat16",
+  "torch_version": "2.14.1+cu130",
+  "device": "Tesla T4",
+  "mean_5_test": {
+    "n_images": 798,
+    "mDice": 93.43,
+    "mIoU": 88.01
+  }
+}
