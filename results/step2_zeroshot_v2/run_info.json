@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-29T08:32:24+00:00",
+  "command": "python src/eval/eval_sam2_zeroshot_v2.py --out_dir outputs/step2_zeroshot_v2",
+  "git_commit": "e5a5cc3fa8dbce039e28da143074c3db4abaa3ba",
+  "git_dirty": false,
+  "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pillow": "13.0.0",
+    "SAM-2": "1.0",
+    "sam2": null
+  },
+  "checkpoint": {
+    "path": "checkpoints/sam2.1_hiera_small.pt",
+    "sha256": "6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38"
+  },
+  "file_sha256": {
+    "splits/train_list.txt": "ee9effa0d60d1a0f551d532c53f110e3dfe093050b512ffda8958571231ca419",
+    "splits/val_list.txt": "51f3cbc5051c41e4ad1f56bd7f7ee2872d971350d1eeaf81b32f41f53e1f7de2",
+    "splits/cvc_sequences.csv": "b0c94b562a978338970054b323e76d0ee22959a760b2c2d17a46c648f9386404",
+    "src/data/dataset.py": "8143079840d6ef9926dc944c3caf5d5c9c09b69afd490a38b2b4226a5dbf4f55",
+    "src/eval/eval_sam2_zeroshot_v2.py": "13bd27bd9cbbe1a6826f69800b5cf2022d4732fdf1f66259bd620edc67574f76",
+    "src/eval/make_evidence.py": "cafc62ad3f649f92c0dd77808dcccbd6d4b82107fe15343167891b083eeb9e13"
+  }
+}

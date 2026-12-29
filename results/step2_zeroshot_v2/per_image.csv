@@ -1,0 +1,970 @@
+﻿dataset,name,n_boxes,gt_area_pct,dice_pct,iou_pct
+Val (171),101.png,1,7.077,97.09,94.34
+Val (171),102.png,1,7.092,96.8,93.8
+Val (171),103.png,1,8.559,98.09,96.25
+Val (171),104.png,1,11.993,94.2,89.03
+Val (171),105.png,1,14.703,96.38,93.01
+Val (171),107.png,1,18.806,97.13,94.42
+Val (171),108.png,1,17.894,97.13,94.42
+Val (171),109.png,1,16.445,97.19,94.54
+Val (171),110.png,1,22.941,97.19,94.53
+Val (171),111.png,1,23.173,96.82,93.83
+Val (171),112.png,1,23.278,97.27,94.69
+Val (171),113.png,1,23.446,97.0,94.17
+Val (171),114.png,1,24.42,95.14,90.74
+Val (171),115.png,1,13.439,91.45,84.25
+Val (171),116.png,1,14.197,93.28,87.4
+Val (171),117.png,1,12.326,95.3,91.02
+Val (171),118.png,1,14.052,83.36,71.47
+Val (171),120.png,1,15.296,94.34,89.28
+Val (171),121.png,1,15.457,94.69,89.92
+Val (171),122.png,1,15.32,89.32,80.7
+Val (171),123.png,1,13.939,94.31,89.24
+Val (171),124.png,1,15.319,94.67,89.89
+Val (171),125.png,1,9.39,95.96,92.24
+Val (171),126.png,1,9.531,95.73,91.81
+Val (171),200.png,1,5.262,77.81,63.68
+Val (171),201.png,1,5.327,30.74,18.16
+Val (171),202.png,1,4.934,80.99,68.05
+Val (171),203.png,1,4.516,92.32,85.74
+Val (171),204.png,1,3.182,88.63,79.59
+Val (171),448.png,1,5.735,97.91,95.9
+Val (171),449.png,1,4.414,98.17,96.41
+Val (171),450.png,1,2.495,97.26,94.66
+Val (171),451.png,1,1.951,97.25,94.65
+Val (171),452.png,1,3.329,96.28,92.83
+Val (171),454.png,1,5.875,96.74,93.69
+Val (171),455.png,1,7.597,97.1,94.37
+Val (171),456.png,1,9.856,97.41,94.96
+Val (171),457.png,1,8.829,94.18,89.0
+Val (171),458.png,1,4.17,95.75,91.84
+Val (171),460.png,1,4.85,94.43,89.45
+Val (171),461.png,1,5.954,96.81,93.82
+Val (171),462.png,1,6.864,95.92,92.16
+Val (171),463.png,1,10.561,95.81,91.95
+Val (171),465.png,1,10.899,95.46,91.32
+Val (171),466.png,1,10.26,95.34,91.09
+Val (171),79.png,1,1.836,89.5,80.99
+Val (171),81.png,1,6.69,92.92,86.78
+Val (171),82.png,1,3.278,94.69,89.91
+Val (171),83.png,1,7.291,91.8,84.85
+Val (171),84.png,1,4.747,95.02,90.52
+Val (171),85.png,1,5.273,96.64,93.49
+Val (171),86.png,1,5.522,95.63,91.62
+Val (171),87.png,1,5.782,92.64,86.3
+Val (171),88.png,1,4.083,95.98,92.27
+Val (171),90.png,1,4.61,97.29,94.72
+Val (171),91.png,1,4.293,97.7,95.5
+Val (171),92.png,1,3.578,95.42,91.24
+Val (171),93.png,1,3.537,93.01,86.94
+Val (171),94.png,1,4.012,95.47,91.33
+Val (171),95.png,1,4.116,95.39,91.19
+Val (171),96.png,1,3.83,98.19,96.45
+Val (171),97.png,1,3.056,96.81,93.81
+Val (171),98.png,1,8.97,96.49,93.22
+Val (171),99.png,1,6.604,96.99,94.15
+Val (171),cju0tl3uz8blh0993wxvn7ly3.png,1,0.527,93.57,87.92
+Val (171),cju15mhjczc8z0801kit5c6di.png,1,13.469,93.71,88.16
+Val (171),cju16b6ynq8e40988m8vx0xnj.png,1,1.843,92.56,86.15
+Val (171),cju171py4qiha0835u8sl59ds.png,1,36.637,97.93,95.94
+Val (171),cju175facms5f0993a5tjikvt.png,1,23.015,97.98,96.04
+Val (171),cju1ats0y372e08011yazcsxm.png,1,15.59,95.27,90.97
+Val (171),cju1c0qb4tzi308355wtsnp0y.png,1,34.903,94.89,90.27
+Val (171),cju1egh885m1l0855ci1lt37c.png,1,2.488,94.58,89.72
+Val (171),cju1fb9236a110801yvg0fwju.png,1,31.66,97.97,96.01
+Val (171),cju1hmff8tkp809931jps6fbr.png,1,39.063,92.65,86.31
+Val (171),cju1hyolc7aqu0878rrkfn1lr.png,1,7.646,91.99,85.17
+Val (171),cju2hdr06v2bq0799mbm3bks1.png,1,23.572,98.91,97.83
+Val (171),cju2htabevq9108015qjei0x7.png,1,45.711,96.22,92.72
+Val (171),cju2i03ptvkiu0799xbbd4det.png,1,8.089,98.14,96.35
+Val (171),cju2nguelpmlj0835rojdn097.png,1,16.603,96.28,92.83
+Val (171),cju2qu37qobl50993aw7ghcfq.png,1,4.582,92.17,85.48
+Val (171),cju2s16zp317h0799gr67jqc2.png,1,28.487,97.27,94.69
+Val (171),cju2spdagu1l50835da1f46fr.png,1,4.324,95.63,91.63
+Val (171),cju2sxf3iqbpv09937iksn8ep.png,1,17.526,93.84,88.4
+Val (171),cju2syxa93yw40799x2iuwabz.png,1,2.139,94.86,90.22
+Val (171),cju2t62nq45jl0799odpufwx6.png,1,19.996,97.38,94.89
+Val (171),cju2tvrvm53ws0801a0jfjdxg.png,1,13.245,96.96,94.1
+Val (171),cju2ueb6j5ado0878vf5md13o.png,2,9.751,95.02,90.51
+Val (171),cju2y0z6g87p10878fpk5d3rq.png,1,23.396,96.91,94.0
+Val (171),cju2yljr0yzhw0988ecf271ly.png,1,22.638,96.34,92.95
+Val (171),cju2zdhsczmn50988z64qwg2q.png,2,13.968,95.43,91.26
+Val (171),cju300m3s04fg0988uzupuf7z.png,1,17.216,95.21,90.86
+Val (171),cju30mm25a53s0799qa5wiqe8.png,1,2.466,91.0,83.48
+Val (171),cju30ywtc0oar0835bp2en7ec.png,1,13.947,96.57,93.37
+Val (171),cju310f6val1v0855xo8tc3gu.png,1,57.643,94.11,88.88
+Val (171),cju31rb7vb6110801p9rhacuw.png,1,5.228,97.21,94.57
+Val (171),cju323ypb1fbb0988gx5rzudb.png,1,38.001,97.37,94.88
+Val (171),cju32l161bi1v07990vm376in.png,1,3.216,90.44,82.55
+Val (171),cju33belnbyhm0878yxl42233.png,2,6.691,91.33,84.04
+Val (171),cju34c1xfyz920993itxkkfad.png,1,25.743,95.77,91.89
+Val (171),cju35i2e63uxr0835h7zgkg9k.png,1,17.247,93.02,86.95
+Val (171),cju35k2fr3vc50988c85qkrwg.png,2,6.522,93.7,88.15
+Val (171),cju3u39fog1bo0871lxjrabks.png,1,8.679,98.93,97.88
+Val (171),cju3umoh1geet0817cmpef5am.png,1,10.733,89.76,81.42
+Val (171),cju3v664kh0px0818y4y7wolf.png,1,6.127,91.1,83.65
+Val (171),cju3v72v5h1qz0818fggilwtq.png,1,3.572,97.51,95.14
+Val (171),cju3xuj20ivgp0818mij8bjrd.png,1,2.981,93.31,87.46
+Val (171),cju3xvoo2iqlc0817eku2r3wl.png,1,5.109,96.72,93.66
+Val (171),cju3y0pjrj1c30755nxekxccj.png,1,3.81,97.62,95.35
+Val (171),cju412uwlkva50850d1ps1ww7.png,1,40.65,97.62,95.36
+Val (171),cju418rckl3ur08012psrx1r1.png,1,13.592,94.98,90.44
+Val (171),cju41s6nbleqy0755e2mslg0b.png,1,9.108,95.84,92.01
+Val (171),cju426tomlhll0818fc0i7nvh.png,1,5.626,96.2,92.67
+Val (171),cju42nm68lpyo0818xvvqmupq.png,1,16.532,96.43,93.11
+Val (171),cju43b8daly4408170e5ev06g.png,1,19.353,97.72,95.55
+Val (171),cju5bf6hxa6m50817rbwettgu.png,1,8.691,95.85,92.03
+Val (171),cju5bhv81abur0850ean02atv.png,1,16.427,96.1,92.48
+Val (171),cju5bj926aiec07559rshy4wa.png,1,4.036,96.29,92.85
+Val (171),cju5boicjagt20871b1fotkh4.png,1,31.651,97.83,95.75
+Val (171),cju5c5xc7algd0817pb1ej5yo.png,1,15.369,94.57,89.7
+Val (171),cju5enq1tcn1i0755hnkon787.png,1,14.474,96.73,93.67
+Val (171),cju5eq8c8ck690850vix98hv3.png,1,30.915,96.55,93.34
+Val (171),cju5eyfe9cpk90987laa7tsl3.png,1,27.259,96.94,94.05
+Val (171),cju5fs6j6d8350801vglraq4u.png,1,22.728,94.07,88.8
+Val (171),cju5ft6mcd5q40987rhjgbrr6.png,1,13.296,96.48,93.2
+Val (171),cju5fu081d8gc0818l3yylujk.png,1,5.573,92.36,85.81
+Val (171),cju5fydrud94708507vo6oy21.png,1,33.919,94.95,90.38
+Val (171),cju5jx7jzf7c90871c2i9aiov.png,1,17.291,97.99,96.06
+Val (171),cju5nxkujgscq0817l9gss626.png,1,16.024,94.61,89.78
+Val (171),cju5v8pgplg6k0755rvi2t63h.png,1,4.35,95.93,92.18
+Val (171),cju5waeduln160817w0agirve.png,1,8.918,95.33,91.08
+Val (171),cju5wj0faly5008187n6530af.png,1,8.757,93.97,88.62
+Val (171),cju5wmvsdlx1j0871npgj8j4b.png,1,3.835,95.27,90.97
+Val (171),cju6ur9l9v9jq0755paud9uka.png,1,2.983,89.18,80.48
+Val (171),cju6w733bveoz0817e600tw72.png,1,9.467,95.41,91.22
+Val (171),cju6xa0qmvzun0818xjukgncj.png,1,11.399,95.94,92.2
+Val (171),cju6ywm40wdbo0987pbftsvtg.png,1,14.701,95.31,91.03
+Val (171),cju6z2616wqbk07555bvnuyr1.png,1,9.388,91.42,84.19
+Val (171),cju77q10sz9ug0801449wu1nu.png,1,10.181,79.61,66.13
+Val (171),cju77vvcwzcm50850lzoykuva.png,1,7.82,96.77,93.75
+Val (171),cju7ap09p1kz10850ldccjebj.png,1,4.931,91.67,84.63
+Val (171),cju7avvi51iox0817ym55y6tt.png,1,51.743,92.25,85.61
+Val (171),cju7b2l561oas0871decgslaf.png,1,8.772,96.0,92.31
+Val (171),cju7bmi1v1pnj0987pa52jjok.png,1,13.481,95.66,91.68
+Val (171),cju7d1tvt25bu08019dvw3uff.png,1,27.812,96.66,93.53
+Val (171),cju7d6ux323ze0987xos3srkx.png,1,37.378,95.95,92.21
+Val (171),cju7dda8w2br20818zhsuz8s7.png,1,36.739,98.18,96.43
+Val (171),cju7dizi82h2i0755doucgnt3.png,1,7.546,97.1,94.37
+Val (171),cju7emdni2py40871ivhxjtut.png,1,35.432,95.54,91.46
+Val (171),cju7ev2b12owa08500bpfpwyw.png,1,19.161,95.73,91.8
+Val (171),cju7f5ghb2r5s0801chwkxxh9.png,1,29.79,97.27,94.69
+Val (171),cju7fd6yt2p740987wkr8exo1.png,1,3.09,95.55,91.48
+Val (171),cju7flevb2wii08188otgs9p2.png,1,66.015,98.03,96.14
+Val (171),cju7fq7mm2pw508176uk5ugtx.png,1,30.143,94.98,90.44
+Val (171),cju83ipu3jwpx0801z5pvguf8.png,1,3.04,95.86,92.06
+Val (171),cju85dx63lic408017f0l0400.png,1,3.081,96.13,92.54
+Val (171),cju87mrypnb1e0818scv1mxxg.png,1,4.079,95.32,91.06
+Val (171),cju87nkyrnb970801q84m47yt.png,1,9.165,93.14,87.17
+Val (171),cju87z6o6nh73085045bzsx6o.png,1,11.722,97.97,96.01
+Val (171),cju88q6h6obpd0871ckmiabbo.png,3,10.433,96.31,92.89
+Val (171),cju89z6pqpqfx0817mfv8ixjc.png,1,1.485,93.29,87.43
+Val (171),cju8abobpqbir08189u01huru.png,1,10.769,98.04,96.16
+Val (171),cju8ando2qqdo0818ck7i1be1.png,1,8.391,94.11,88.87
+Val (171),cju8ashhnquqr0801rwduzt7d.png,1,7.229,94.92,90.32
+Val (171),cju8bff9nrfi10850fmfzbf8v.png,1,11.013,95.77,91.88
+Val (171),cju8c5zcbsdfz0801o5t6jag1.png,1,2.621,94.17,88.99
+Val (171),cju8c9akjsdjj0850s67uzlxq.png,1,12.117,97.59,95.3
+Val (171),cju8d2q30tfhs0801n7lx77xl.png,1,16.964,97.69,95.48
+Val (171),cju8dk7eztzup08182yxko5zh.png,1,5.48,95.57,91.51
+Val (171),cju8dm2cau2km0818jsv9eeq2.png,1,11.753,98.09,96.26
+Val (171),cjyzu3reghjya0794w7pwoi50.png,1,12.074,92.92,86.77
+Val (171),ck2bxqz3evvg20794iiyv5v2m.png,1,8.725,91.06,83.58
+Kvasir,cju0u82z3cuma0835wlxrnrjv.png,1,24.693,95.55,91.47
+Kvasir,cju15wdt3zla10801odjiw7sy.png,1,16.356,97.27,94.69
+Kvasir,cju16ach3m1da0993r1dq3sn2.png,1,26.653,98.61,97.25
+Kvasir,cju16whaj0e7n0855q7b6cjkm.png,1,26.007,46.25,30.08
+Kvasir,cju17z0qongpa0993de4boim4.png,1,5.08,96.29,92.85
+Kvasir,cju1amqw6p8pw0993d9gc5crl.png,1,2.448,92.11,85.37
+Kvasir,cju1bm8063nmh07996rsjjemq.png,1,24.374,92.74,86.47
+Kvasir,cju1c3218411b08014g9f6gig.png,1,15.894,96.93,94.03
+Kvasir,cju1cbokpuiw70988j4lq1fpi.png,1,4.212,97.13,94.42
+Kvasir,cju1cj3f0qi5n0993ut8f49rj.png,1,23.469,97.75,95.6
+Kvasir,cju1cqc7n4gpy0855jt246k68.png,1,3.451,94.19,89.02
+Kvasir,cju1ddr6p4k5z08780uuuzit2.png,1,3.175,94.69,89.91
+Kvasir,cju1f8w0t65en0799m9oacq0q.png,1,9.24,94.49,89.55
+Kvasir,cju1h89h6xbnx08352k2790o9.png,1,8.396,96.89,93.98
+Kvasir,cju1hp9i2xu8e0988u2dazk7m.png,1,12.834,97.23,94.6
+Kvasir,cju2hfqnmhisa0993gpleeldd.png,2,1.882,90.83,83.2
+Kvasir,cju2hjrqcvi2j0801bx1i6gxg.png,2,1.549,95.43,91.26
+Kvasir,cju2hos57llxm08359g92p6jj.png,1,13.459,97.34,94.83
+Kvasir,cju2hqt33lmra0988fr5ijv8j.png,1,14.97,97.62,95.34
+Kvasir,cju2lberzkdzm09938cl40pog.png,1,21.029,96.34,92.94
+Kvasir,cju2mh8t6p07008350e01tx2a.png,1,6.225,96.3,92.87
+Kvasir,cju2nnqrqzp580855z8mhzgd6.png,1,57.746,92.56,86.14
+Kvasir,cju2np2k9zi3v079992ypxqkn.png,1,10.054,95.88,92.09
+Kvasir,cju2omjpeqj5a0988pjdlb8l1.png,1,26.199,97.52,95.16
+Kvasir,cju2osuru0ki00855txo0n3uu.png,1,17.59,98.21,96.48
+Kvasir,cju2pag1f0s4r0878h52uq83s.png,1,5.385,95.77,91.89
+Kvasir,cju2rga4psq9n09881z519xx0.png,1,5.475,96.3,92.86
+Kvasir,cju2rmd2rsw9g09888hh1efu0.png,1,0.691,91.66,84.61
+Kvasir,cju2rqo702wpx0855fn7d5cxh.png,1,2.908,94.28,89.18
+Kvasir,cju2top2ruxxy0988p1svx36g.png,1,20.291,96.57,93.36
+Kvasir,cju2wve9v7esz0878mxsdcy04.png,1,5.493,95.73,91.81
+Kvasir,cju2y40d8ulqo0993q0adtgtb.png,1,13.329,88.49,79.36
+Kvasir,cju2yi9tz8vky0801yqip0xyl.png,1,26.178,97.33,94.81
+Kvasir,cju2yo1j1v0qz09934o0e683p.png,1,30.596,95.34,91.1
+Kvasir,cju2yv4imv6cz099314jveiib.png,1,11.003,95.59,91.55
+Kvasir,cju2zp89k9q1g0855k1x0f1xa.png,1,2.689,94.86,90.23
+Kvasir,cju2zwg05a0oy0801yr73ig7g.png,1,11.756,97.8,95.7
+Kvasir,cju30ajhw09sx0988qyahx9s8.png,2,28.272,90.66,82.92
+Kvasir,cju30gxjq0djk0988jytm49rs.png,1,8.028,96.57,93.37
+Kvasir,cju30j1rgadut0801vuyrsnt8.png,1,2.446,94.2,89.04
+Kvasir,cju31w6goazci0799n014ly1q.png,1,12.59,89.12,80.38
+Kvasir,cju32srle1xfq083575i3fl75.png,1,6.323,94.76,90.05
+Kvasir,cju34m7h536wq0988xz7gx79v.png,1,10.324,96.46,93.15
+Kvasir,cju34xspwzenf0993cyzajv9n.png,2,18.905,96.91,94.0
+Kvasir,cju3tp94kfstl08181awh6z49.png,1,60.821,91.28,83.97
+Kvasir,cju3uhb79gcgr0871orbrbi3x.png,10,4.604,90.32,82.35
+Kvasir,cju3v11mrgwwb0755u242ygye.png,1,7.41,93.62,88.0
+Kvasir,cju3x5u2tiihx0818914gzxy1.png,1,24.017,98.06,96.19
+Kvasir,cju3xga12iixg0817dijbvjxw.png,1,29.099,95.53,91.44
+Kvasir,cju3ya7goj6at0818v2l5ay7f.png,2,3.377,91.24,83.89
+Kvasir,cju3ykamdj9u208503pygyuc8.png,2,1.668,92.56,86.16
+Kvasir,cju40m0rjkpw80871z6n6yg1u.png,2,21.468,88.34,79.11
+Kvasir,cju42qet0lsq90871e50xbnuv.png,1,7.519,96.7,93.61
+Kvasir,cju42wamblrqn098798r2yyok.png,1,22.79,96.5,93.23
+Kvasir,cju43jcqim2cp08172dvjvyui.png,1,3.009,94.4,89.4
+Kvasir,cju45rj7ln8980850a7821fov.png,2,10.71,95.87,92.07
+Kvasir,cju45ty6zn9oz0850qy4qnck1.png,1,11.452,94.61,89.78
+Kvasir,cju45v0pungu40871acnwtmu5.png,1,14.37,96.31,92.88
+Kvasir,cju5cky5xb0ay0801oxet697t.png,1,5.456,87.69,78.09
+Kvasir,cju5clr68b48r0755cmuvponm.png,1,8.56,94.91,90.32
+Kvasir,cju5hi52odyf90817prvcwg45.png,1,21.255,97.39,94.9
+Kvasir,cju5hyi9yegob0755ho3do8en.png,2,8.858,96.83,93.86
+Kvasir,cju5k3j3uf6de0817hszzfr7n.png,1,3.558,94.12,88.9
+Kvasir,cju5o4pk9h0720755lgp9jq8m.png,1,24.322,96.67,93.55
+Kvasir,cju5wrrs0m2af0818vmnajbtw.png,1,2.268,94.66,89.86
+Kvasir,cju5x00l6m5j608503k78ptee.png,1,39.051,92.4,85.88
+Kvasir,cju5xjn5mm78b09871spyqhhr.png,1,16.477,96.43,93.1
+Kvasir,cju5xkwzxmf0z0818gk4xabdm.png,1,17.136,96.06,92.41
+Kvasir,cju5xq3tdm9fn0987pbedxdg5.png,1,3.577,89.86,81.59
+Kvasir,cju5y4hgqmk0i08180rjhbwvp.png,1,12.84,94.85,90.2
+Kvasir,cju5yeqiwmkgl0801fzv2douc.png,2,20.689,86.69,76.5
+Kvasir,cju6us80mv1b50871ebyq2wxa.png,1,1.299,88.71,79.72
+Kvasir,cju6uy20suzbl0987rzuhz7z9.png,1,17.317,96.19,92.65
+Kvasir,cju6v1m1xv07w09870ah3njy1.png,2,6.069,95.41,91.23
+Kvasir,cju6vifjlv55z0987un6y4zdo.png,1,61.481,96.65,93.52
+Kvasir,cju6vrs1ov8cr098788h8gs6j.png,1,5.09,94.58,89.71
+Kvasir,cju6x0yqbvxqt0755dhxislgb.png,1,13.387,88.12,78.77
+Kvasir,cju7ajnbo1gvm098749rdouk0.png,1,22.671,96.08,92.46
+Kvasir,cju7awzmu1ncs0871hziy65zx.png,1,7.98,96.61,93.44
+Kvasir,cju7bd1qu1mx409877xjxibox.png,1,9.371,94.64,89.82
+Kvasir,cju7bgnvb1sf808717qa799ir.png,1,18.732,95.57,91.51
+Kvasir,cju7crgxa28550755wbsgqkel.png,1,14.552,92.15,85.45
+Kvasir,cju7da88w2eod0755wejzynvt.png,1,3.455,94.12,88.89
+Kvasir,cju7ddtz729960801uazp1knc.png,1,17.247,94.92,90.33
+Kvasir,cju7do8c72dbo0801vxfzxdc4.png,1,4.108,92.35,85.79
+Kvasir,cju7dymur2od30755eg8yv2ht.png,1,14.072,93.49,87.78
+Kvasir,cju7ecl9i2i060987xawjp4l0.png,1,23.557,96.61,93.44
+Kvasir,cju7fbndk2sl608015ravktum.png,1,11.047,96.25,92.76
+Kvasir,cju7fcgbe2z3p07550vaflqdb.png,1,9.518,96.19,92.66
+Kvasir,cju7fpfzq2wyf0818xxd1oziv.png,1,20.672,90.19,82.14
+Kvasir,cju84hibuktj80871u519o71q.png,1,6.282,97.2,94.55
+Kvasir,cju88cddensj00987788yotmg.png,1,5.652,96.48,93.2
+Kvasir,cju88t4fvokxf07558ymyh281.png,1,5.284,96.34,92.93
+Kvasir,cju88vx2uoocy075531lc63n3.png,1,3.312,95.52,91.42
+Kvasir,cju8alhigqn2h0801zksudldd.png,1,29.601,98.41,96.87
+Kvasir,cju8aqq8uqmoq0987hphto9gg.png,1,26.539,96.32,92.91
+Kvasir,cju8bk8oirjhw0817hgkua2w8.png,1,29.453,97.95,95.98
+Kvasir,cju8c2rqzs5t80850d0zky5dy.png,1,31.125,94.89,90.27
+Kvasir,cju8d4jgatgpj0871q2ophhkm.png,1,14.568,95.85,92.04
+Kvasir,cju8dqkrqu83i0818ev74qpxq.png,1,59.621,53.47,36.49
+CVC-ClinicDB,100.png,1,6.524,96.1,92.5
+CVC-ClinicDB,106.png,1,13.078,95.49,91.36
+CVC-ClinicDB,119.png,1,11.636,90.83,83.19
+CVC-ClinicDB,134.png,1,6.44,97.4,94.94
+CVC-ClinicDB,14.png,1,20.98,97.1,94.36
+CVC-ClinicDB,148.png,1,8.964,98.35,96.75
+CVC-ClinicDB,154.png,1,0.543,94.63,89.81
+CVC-ClinicDB,163.png,1,4.668,96.76,93.72
+CVC-ClinicDB,166.png,1,6.63,95.6,91.56
+CVC-ClinicDB,171.png,1,4.705,97.76,95.62
+CVC-ClinicDB,179.png,1,2.711,95.73,91.81
+CVC-ClinicDB,181.png,1,2.906,95.94,92.2
+CVC-ClinicDB,185.png,1,4.424,97.33,94.79
+CVC-ClinicDB,191.png,1,1.146,96.61,93.44
+CVC-ClinicDB,205.png,1,2.737,90.91,83.33
+CVC-ClinicDB,21.png,1,27.015,89.35,80.76
+CVC-ClinicDB,240.png,1,11.432,92.73,86.44
+CVC-ClinicDB,25.png,1,45.88,94.65,89.85
+CVC-ClinicDB,251.png,1,7.218,89.99,81.8
+CVC-ClinicDB,266.png,1,24.14,90.06,81.92
+CVC-ClinicDB,279.png,1,2.478,93.45,87.71
+CVC-ClinicDB,287.png,1,3.171,92.74,86.47
+CVC-ClinicDB,300.png,1,7.555,94.77,90.05
+CVC-ClinicDB,307.png,1,9.97,95.22,90.88
+CVC-ClinicDB,31.png,1,7.549,95.18,90.81
+CVC-ClinicDB,349.png,1,21.446,92.62,86.25
+CVC-ClinicDB,353.png,1,7.172,85.89,75.26
+CVC-ClinicDB,374.png,1,1.174,92.17,85.49
+CVC-ClinicDB,381.png,1,2.427,94.48,89.53
+CVC-ClinicDB,388.png,1,23.191,95.31,91.05
+CVC-ClinicDB,397.png,1,13.469,97.09,94.35
+CVC-ClinicDB,400.png,1,6.145,97.16,94.47
+CVC-ClinicDB,404.png,1,9.837,94.53,89.63
+CVC-ClinicDB,42.png,1,6.215,95.3,91.02
+CVC-ClinicDB,425.png,1,2.465,94.36,89.32
+CVC-ClinicDB,429.png,1,6.938,96.21,92.69
+CVC-ClinicDB,431.png,1,5.709,96.35,92.95
+CVC-ClinicDB,442.png,1,3.676,88.56,79.47
+CVC-ClinicDB,453.png,1,3.666,96.44,93.12
+CVC-ClinicDB,459.png,1,3.789,96.63,93.48
+CVC-ClinicDB,464.png,1,7.697,97.15,94.46
+CVC-ClinicDB,474.png,1,17.043,92.35,85.79
+CVC-ClinicDB,481.png,1,13.577,94.06,88.78
+CVC-ClinicDB,483.png,1,19.913,96.05,92.4
+CVC-ClinicDB,492.png,1,20.494,97.38,94.89
+CVC-ClinicDB,50.png,1,2.662,92.91,86.75
+CVC-ClinicDB,52.png,1,0.949,92.6,86.22
+CVC-ClinicDB,526.png,1,7.746,96.52,93.27
+CVC-ClinicDB,529.png,1,2.36,92.56,86.15
+CVC-ClinicDB,545.png,1,5.677,96.85,93.9
+CVC-ClinicDB,555.png,2,6.655,91.68,84.65
+CVC-ClinicDB,559.png,1,0.337,89.95,81.73
+CVC-ClinicDB,561.png,2,5.179,91.76,84.77
+CVC-ClinicDB,569.png,2,2.298,90.8,83.15
+CVC-ClinicDB,571.png,2,3.742,92.23,85.58
+CVC-ClinicDB,575.png,1,4.127,94.19,89.03
+CVC-ClinicDB,61.png,1,1.979,97.04,94.24
+CVC-ClinicDB,65.png,1,1.237,94.69,89.91
+CVC-ClinicDB,66.png,1,1.448,95.59,91.56
+CVC-ClinicDB,73.png,3,2.818,91.28,83.96
+CVC-ClinicDB,80.png,1,1.166,92.49,86.02
+CVC-ClinicDB,89.png,1,4.391,96.22,92.71
+CVC-300,149.png,1,9.629,96.26,92.79
+CVC-300,150.png,1,7.178,95.95,92.21
+CVC-300,151.png,1,5.088,93.48,87.76
+CVC-300,152.png,1,4.235,85.41,74.54
+CVC-300,153.png,1,4.618,83.85,72.2
+CVC-300,154.png,1,4.139,92.42,85.92
+CVC-300,155.png,1,3.48,91.82,84.87
+CVC-300,156.png,1,3.059,89.83,81.54
+CVC-300,157.png,1,2.323,95.51,91.4
+CVC-300,158.png,1,2.263,96.37,93.0
+CVC-300,159.png,1,2.508,94.62,89.79
+CVC-300,160.png,1,2.133,94.97,90.41
+CVC-300,161.png,1,2.377,90.67,82.94
+CVC-300,162.png,1,1.863,93.27,87.4
+CVC-300,163.png,1,2.824,94.44,89.47
+CVC-300,164.png,1,3.362,94.48,89.53
+CVC-300,165.png,1,4.163,94.97,90.42
+CVC-300,166.png,1,5.265,95.91,92.14
+CVC-300,167.png,1,2.897,94.95,90.38
+CVC-300,168.png,1,2.536,94.71,89.96
+CVC-300,169.png,1,3.957,93.26,87.37
+CVC-300,170.png,1,7.511,94.04,88.76
+CVC-300,171.png,1,18.42,94.84,90.18
+CVC-300,172.png,1,2.761,94.83,90.16
+CVC-300,173.png,1,3.42,92.32,85.73
+CVC-300,174.png,1,2.832,94.44,89.47
+CVC-300,175.png,1,4.223,90.37,82.43
+CVC-300,176.png,1,4.436,96.07,92.43
+CVC-300,177.png,1,2.694,95.76,91.86
+CVC-300,178.png,1,2.594,90.84,83.22
+CVC-300,179.png,1,2.785,92.44,85.95
+CVC-300,180.png,1,4.771,96.27,92.81
+CVC-300,181.png,1,3.488,92.69,86.38
+CVC-300,182.png,1,2.682,96.4,93.06
+CVC-300,183.png,1,2.03,95.02,90.51
+CVC-300,184.png,1,2.254,94.78,90.08
+CVC-300,185.png,1,1.114,96.34,92.94
+CVC-300,186.png,1,1.359,93.59,87.95
+CVC-300,187.png,1,1.517,94.94,90.37
+CVC-300,188.png,1,1.434,96.4,93.05
+CVC-300,189.png,1,2.945,93.41,87.64
+CVC-300,190.png,1,2.318,95.15,90.76
+CVC-300,191.png,1,4.011,96.29,92.84
+CVC-300,192.png,1,3.451,91.12,83.69
+CVC-300,193.png,1,3.838,94.23,89.09
+CVC-300,194.png,1,4.167,94.31,89.22
+CVC-300,195.png,1,2.641,92.21,85.54
+CVC-300,196.png,1,2.756,96.36,92.98
+CVC-300,197.png,1,5.291,93.65,88.05
+CVC-300,198.png,1,1.833,97.52,95.15
+CVC-300,199.png,1,2.724,94.44,89.46
+CVC-300,200.png,1,1.627,92.26,85.63
+CVC-300,201.png,1,1.271,94.96,90.4
+CVC-300,202.png,1,3.479,94.55,89.66
+CVC-300,203.png,1,2.462,94.97,90.43
+CVC-300,204.png,1,1.453,76.06,61.37
+CVC-300,205.png,1,0.825,89.68,81.28
+CVC-300,206.png,1,0.764,93.19,87.24
+CVC-300,207.png,1,1.05,91.39,84.14
+CVC-300,208.png,1,0.547,93.95,88.6
+CVC-ColonDB,1.png,1,0.509,87.33,77.51
+CVC-ColonDB,10.png,1,2.099,96.37,93.0
+CVC-ColonDB,100.png,1,5.621,95.81,91.95
+CVC-ColonDB,101.png,1,4.123,95.68,91.72
+CVC-ColonDB,102.png,1,10.514,90.48,82.62
+CVC-ColonDB,103.png,1,13.269,93.81,88.34
+CVC-ColonDB,104.png,1,14.914,96.86,93.9
+CVC-ColonDB,105.png,1,11.835,94.29,89.2
+CVC-ColonDB,106.png,1,8.877,94.78,90.08
+CVC-ColonDB,107.png,1,5.855,95.87,92.06
+CVC-ColonDB,108.png,1,8.025,92.65,86.3
+CVC-ColonDB,109.png,1,5.211,96.73,93.67
+CVC-ColonDB,11.png,1,11.278,90.3,82.32
+CVC-ColonDB,110.png,1,7.108,96.86,93.9
+CVC-ColonDB,111.png,1,9.683,96.88,93.95
+CVC-ColonDB,112.png,1,7.178,93.65,88.06
+CVC-ColonDB,113.png,1,8.756,91.19,83.81
+CVC-ColonDB,114.png,1,5.132,94.14,88.94
+CVC-ColonDB,115.png,1,2.434,89.37,80.78
+CVC-ColonDB,116.png,1,1.402,83.23,71.28
+CVC-ColonDB,117.png,1,2.944,95.02,90.51
+CVC-ColonDB,118.png,1,3.52,96.09,92.47
+CVC-ColonDB,119.png,1,3.26,91.02,83.52
+CVC-ColonDB,12.png,1,3.107,95.45,91.3
+CVC-ColonDB,120.png,1,3.652,93.45,87.71
+CVC-ColonDB,121.png,1,18.099,93.93,88.55
+CVC-ColonDB,122.png,1,15.634,93.76,88.25
+CVC-ColonDB,123.png,1,14.173,90.85,83.24
+CVC-ColonDB,124.png,1,11.518,92.97,86.87
+CVC-ColonDB,125.png,1,14.626,89.81,81.5
+CVC-ColonDB,126.png,1,9.745,93.34,87.5
+CVC-ColonDB,127.png,1,11.789,94.82,90.16
+CVC-ColonDB,128.png,1,6.6,94.65,89.84
+CVC-ColonDB,129.png,1,13.299,94.98,90.43
+CVC-ColonDB,13.png,1,2.559,90.58,82.78
+CVC-ColonDB,130.png,1,12.501,95.19,90.81
+CVC-ColonDB,131.png,1,5.311,89.07,80.3
+CVC-ColonDB,132.png,1,4.247,94.97,90.42
+CVC-ColonDB,133.png,1,4.69,96.2,92.68
+CVC-ColonDB,134.png,1,5.545,93.85,88.42
+CVC-ColonDB,135.png,1,5.557,94.55,89.66
+CVC-ColonDB,136.png,1,6.546,92.42,85.91
+CVC-ColonDB,137.png,1,15.113,95.4,91.2
+CVC-ColonDB,138.png,1,12.795,95.25,90.93
+CVC-ColonDB,139.png,1,8.16,90.24,82.21
+CVC-ColonDB,14.png,1,4.797,94.93,90.34
+CVC-ColonDB,140.png,1,8.01,82.6,70.36
+CVC-ColonDB,141.png,1,9.208,93.8,88.32
+CVC-ColonDB,142.png,1,9.126,95.53,91.45
+CVC-ColonDB,143.png,1,4.837,96.98,94.15
+CVC-ColonDB,144.png,1,12.218,93.64,88.03
+CVC-ColonDB,145.png,1,13.099,96.25,92.77
+CVC-ColonDB,146.png,1,5.693,94.58,89.72
+CVC-ColonDB,147.png,1,4.637,93.88,88.47
+CVC-ColonDB,148.png,1,6.483,95.33,91.08
+CVC-ColonDB,149.png,1,9.629,96.26,92.79
+CVC-ColonDB,15.png,1,3.489,94.92,90.34
+CVC-ColonDB,150.png,1,7.178,95.95,92.21
+CVC-ColonDB,151.png,1,5.088,93.48,87.76
+CVC-ColonDB,152.png,1,4.235,85.41,74.54
+CVC-ColonDB,153.png,1,4.618,83.85,72.2
+CVC-ColonDB,154.png,1,4.139,92.42,85.92
+CVC-ColonDB,155.png,1,3.48,91.82,84.87
+CVC-ColonDB,156.png,1,3.059,89.83,81.54
+CVC-ColonDB,157.png,1,2.323,95.51,91.4
+CVC-ColonDB,158.png,1,2.263,96.37,93.0
+CVC-ColonDB,159.png,1,2.508,94.62,89.79
+CVC-ColonDB,16.png,1,9.248,94.46,89.51
+CVC-ColonDB,160.png,1,2.133,94.97,90.41
+CVC-ColonDB,161.png,1,2.377,90.67,82.94
+CVC-ColonDB,162.png,1,1.863,93.27,87.4
+CVC-ColonDB,163.png,1,2.824,94.44,89.47
+CVC-ColonDB,164.png,1,3.362,94.48,89.53
+CVC-ColonDB,165.png,1,4.163,94.97,90.42
+CVC-ColonDB,166.png,1,5.265,95.91,92.14
+CVC-ColonDB,167.png,1,2.897,94.95,90.38
+CVC-ColonDB,168.png,1,2.536,94.71,89.96
+CVC-ColonDB,169.png,1,3.957,93.26,87.37
+CVC-ColonDB,17.png,1,7.243,95.66,91.68
+CVC-ColonDB,170.png,1,7.511,94.04,88.76
+CVC-ColonDB,171.png,1,18.42,94.84,90.18
+CVC-ColonDB,172.png,1,2.761,94.83,90.16
+CVC-ColonDB,173.png,1,3.42,92.32,85.73
+CVC-ColonDB,174.png,1,2.832,94.44,89.47
+CVC-ColonDB,175.png,1,4.223,90.37,82.43
+CVC-ColonDB,176.png,1,4.436,96.07,92.43
+CVC-ColonDB,177.png,1,2.694,95.76,91.86
+CVC-ColonDB,178.png,1,2.594,90.84,83.22
+CVC-ColonDB,179.png,1,2.785,92.44,85.95
+CVC-ColonDB,18.png,1,5.032,93.31,87.46
+CVC-ColonDB,180.png,1,4.771,96.27,92.81
+CVC-ColonDB,181.png,1,3.488,92.69,86.38
+CVC-ColonDB,182.png,1,2.682,96.4,93.06
+CVC-ColonDB,183.png,1,2.03,95.02,90.51
+CVC-ColonDB,184.png,1,2.254,94.78,90.08
+CVC-ColonDB,185.png,1,1.114,96.34,92.94
+CVC-ColonDB,186.png,1,1.359,93.59,87.95
+CVC-ColonDB,187.png,1,1.517,94.94,90.37
+CVC-ColonDB,188.png,1,1.434,96.4,93.05
+CVC-ColonDB,189.png,1,2.945,93.41,87.64
+CVC-ColonDB,19.png,1,6.275,93.95,88.59
+CVC-ColonDB,190.png,1,2.318,95.15,90.76
+CVC-ColonDB,191.png,1,4.011,96.29,92.84
+CVC-ColonDB,192.png,1,3.451,91.12,83.69
+CVC-ColonDB,193.png,1,3.838,94.23,89.09
+CVC-ColonDB,194.png,1,4.167,94.31,89.22
+CVC-ColonDB,195.png,1,2.641,92.21,85.54
+CVC-ColonDB,196.png,1,2.756,96.36,92.98
+CVC-ColonDB,197.png,1,5.291,93.65,88.05
+CVC-ColonDB,198.png,1,1.833,97.52,95.15
+CVC-ColonDB,199.png,1,2.724,94.44,89.46
+CVC-ColonDB,2.png,1,0.367,84.93,73.8
+CVC-ColonDB,20.png,1,10.368,93.95,88.6
+CVC-ColonDB,200.png,1,1.628,92.25,85.61
+CVC-ColonDB,201.png,1,1.271,94.96,90.4
+CVC-ColonDB,202.png,1,3.479,94.55,89.66
+CVC-ColonDB,203.png,1,2.462,94.97,90.43
+CVC-ColonDB,204.png,1,1.453,76.06,61.37
+CVC-ColonDB,205.png,1,0.825,89.68,81.28
+CVC-ColonDB,206.png,1,0.764,93.19,87.24
+CVC-ColonDB,207.png,1,1.05,91.39,84.14
+CVC-ColonDB,208.png,1,0.547,93.95,88.6
+CVC-ColonDB,209.png,1,0.923,94.73,89.99
+CVC-ColonDB,21.png,1,7.31,93.62,88.0
+CVC-ColonDB,210.png,1,2.076,95.66,91.69
+CVC-ColonDB,211.png,1,2.345,83.9,72.27
+CVC-ColonDB,212.png,1,4.423,95.45,91.29
+CVC-ColonDB,213.png,1,4.066,93.91,88.52
+CVC-ColonDB,214.png,1,3.123,96.19,92.66
+CVC-ColonDB,215.png,1,3.29,95.93,92.18
+CVC-ColonDB,216.png,1,3.943,93.82,88.36
+CVC-ColonDB,217.png,1,2.661,95.45,91.3
+CVC-ColonDB,218.png,1,6.969,95.6,91.58
+CVC-ColonDB,219.png,1,6.107,93.88,88.46
+CVC-ColonDB,22.png,1,5.774,95.58,91.53
+CVC-ColonDB,220.png,1,4.033,95.28,90.98
+CVC-ColonDB,221.png,1,4.127,93.93,88.55
+CVC-ColonDB,222.png,1,4.207,95.06,90.59
+CVC-ColonDB,223.png,1,3.832,93.08,87.05
+CVC-ColonDB,224.png,1,1.819,94.67,89.88
+CVC-ColonDB,225.png,1,1.075,90.53,82.7
+CVC-ColonDB,226.png,1,4.218,92.97,86.87
+CVC-ColonDB,227.png,1,18.509,91.15,83.74
+CVC-ColonDB,228.png,1,18.993,92.98,86.87
+CVC-ColonDB,229.png,1,8.274,97.45,95.02
+CVC-ColonDB,23.png,1,5.238,94.59,89.74
+CVC-ColonDB,230.png,1,5.322,96.37,93.0
+CVC-ColonDB,231.png,1,2.383,95.55,91.48
+CVC-ColonDB,232.png,1,4.611,95.79,91.92
+CVC-ColonDB,233.png,1,5.225,95.69,91.73
+CVC-ColonDB,234.png,1,4.274,93.91,88.52
+CVC-ColonDB,235.png,1,2.643,93.35,87.52
+CVC-ColonDB,236.png,1,6.952,97.55,95.22
+CVC-ColonDB,237.png,1,11.728,95.69,91.74
+CVC-ColonDB,238.png,1,10.399,96.24,92.76
+CVC-ColonDB,239.png,1,7.2,96.94,94.06
+CVC-ColonDB,24.png,1,8.335,95.78,91.9
+CVC-ColonDB,240.png,1,5.409,95.32,91.06
+CVC-ColonDB,241.png,1,3.799,93.1,87.09
+CVC-ColonDB,242.png,1,3.424,95.58,91.54
+CVC-ColonDB,243.png,1,2.745,93.07,87.03
+CVC-ColonDB,244.png,1,2.751,90.35,82.4
+CVC-ColonDB,245.png,1,3.424,95.58,91.54
+CVC-ColonDB,246.png,1,2.745,93.07,87.03
+CVC-ColonDB,247.png,1,2.751,90.35,82.4
+CVC-ColonDB,248.png,1,3.424,95.58,91.54
+CVC-ColonDB,249.png,1,2.745,93.07,87.03
+CVC-ColonDB,25.png,1,3.217,88.96,80.11
+CVC-ColonDB,250.png,1,2.751,90.35,82.4
+CVC-ColonDB,251.png,1,3.424,95.58,91.54
+CVC-ColonDB,252.png,1,2.745,93.07,87.03
+CVC-ColonDB,253.png,1,2.751,90.35,82.4
+CVC-ColonDB,254.png,1,3.424,95.58,91.54
+CVC-ColonDB,255.png,1,2.745,93.07,87.03
+CVC-ColonDB,256.png,1,2.751,90.35,82.4
+CVC-ColonDB,257.png,1,3.424,95.58,91.54
+CVC-ColonDB,258.png,1,2.745,93.07,87.03
+CVC-ColonDB,259.png,1,2.751,90.35,82.4
+CVC-ColonDB,26.png,1,2.106,90.35,82.4
+CVC-ColonDB,260.png,1,3.424,95.58,91.54
+CVC-ColonDB,261.png,1,2.745,93.07,87.03
+CVC-ColonDB,262.png,1,2.751,90.35,82.4
+CVC-ColonDB,263.png,1,3.424,95.58,91.54
+CVC-ColonDB,264.png,1,1.409,84.06,72.5
+CVC-ColonDB,265.png,1,1.382,89.52,81.02
+CVC-ColonDB,266.png,1,3.661,89.92,81.68
+CVC-ColonDB,267.png,1,0.857,83.93,72.31
+CVC-ColonDB,268.png,1,0.995,72.94,57.4
+CVC-ColonDB,269.png,1,1.727,87.63,77.98
+CVC-ColonDB,27.png,1,1.956,94.8,90.11
+CVC-ColonDB,270.png,1,5.751,26.93,15.56
+CVC-ColonDB,271.png,1,1.409,84.06,72.5
+CVC-ColonDB,272.png,1,1.382,89.52,81.02
+CVC-ColonDB,273.png,1,1.952,92.98,86.89
+CVC-ColonDB,274.png,1,8.328,92.38,85.84
+CVC-ColonDB,275.png,1,9.361,94.39,89.38
+CVC-ColonDB,276.png,1,12.323,90.81,83.16
+CVC-ColonDB,277.png,1,7.992,92.12,85.4
+CVC-ColonDB,278.png,1,5.092,90.28,82.28
+CVC-ColonDB,279.png,1,6.714,92.19,85.51
+CVC-ColonDB,28.png,1,9.951,91.57,84.45
+CVC-ColonDB,280.png,1,5.696,93.11,87.1
+CVC-ColonDB,281.png,1,5.274,91.92,85.05
+CVC-ColonDB,282.png,1,3.251,97.28,94.69
+CVC-ColonDB,283.png,1,3.147,95.92,92.17
+CVC-ColonDB,284.png,1,6.209,93.78,88.28
+CVC-ColonDB,285.png,1,7.836,92.12,85.39
+CVC-ColonDB,286.png,1,11.998,62.25,45.19
+CVC-ColonDB,287.png,1,9.287,93.91,88.52
+CVC-ColonDB,288.png,1,10.163,96.07,92.43
+CVC-ColonDB,289.png,1,11.091,93.07,87.05
+CVC-ColonDB,29.png,1,8.495,91.24,83.89
+CVC-ColonDB,290.png,1,7.299,92.26,85.64
+CVC-ColonDB,291.png,1,7.236,92.23,85.57
+CVC-ColonDB,292.png,1,4.949,31.81,18.91
+CVC-ColonDB,293.png,1,7.153,93.75,88.24
+CVC-ColonDB,294.png,1,8.328,92.38,85.84
+CVC-ColonDB,295.png,1,9.361,94.39,89.38
+CVC-ColonDB,296.png,1,12.323,90.81,83.16
+CVC-ColonDB,297.png,1,7.992,92.12,85.4
+CVC-ColonDB,298.png,1,5.092,90.28,82.28
+CVC-ColonDB,299.png,1,6.714,92.19,85.51
+CVC-ColonDB,3.png,1,5.086,90.4,82.48
+CVC-ColonDB,30.png,1,3.47,95.86,92.05
+CVC-ColonDB,300.png,1,5.696,93.11,87.1
+CVC-ColonDB,301.png,1,32.186,88.13,78.78
+CVC-ColonDB,302.png,1,52.858,93.93,88.56
+CVC-ColonDB,303.png,1,52.294,89.74,81.39
+CVC-ColonDB,304.png,1,49.446,94.64,89.83
+CVC-ColonDB,305.png,1,47.794,93.73,88.21
+CVC-ColonDB,306.png,1,40.062,90.3,82.31
+CVC-ColonDB,307.png,1,28.756,90.55,82.72
+CVC-ColonDB,308.png,1,39.052,84.18,72.68
+CVC-ColonDB,309.png,1,22.959,84.6,73.31
+CVC-ColonDB,31.png,1,4.426,96.52,93.28
+CVC-ColonDB,310.png,1,63.153,97.15,94.46
+CVC-ColonDB,311.png,1,40.347,93.71,88.16
+CVC-ColonDB,312.png,1,39.001,92.06,85.29
+CVC-ColonDB,313.png,1,29.83,90.03,81.87
+CVC-ColonDB,314.png,1,32.903,94.36,89.33
+CVC-ColonDB,315.png,1,24.845,92.67,86.34
+CVC-ColonDB,316.png,1,18.006,85.46,74.61
+CVC-ColonDB,317.png,1,31.349,90.53,82.7
+CVC-ColonDB,318.png,1,38.32,93.58,87.93
+CVC-ColonDB,319.png,1,30.781,91.73,84.73
+CVC-ColonDB,32.png,1,9.157,95.12,90.7
+CVC-ColonDB,320.png,1,28.987,85.97,75.39
+CVC-ColonDB,321.png,1,29.056,96.66,93.54
+CVC-ColonDB,322.png,1,47.033,98.93,97.88
+CVC-ColonDB,323.png,1,27.502,95.27,90.97
+CVC-ColonDB,324.png,1,13.677,96.29,92.84
+CVC-ColonDB,325.png,1,17.987,97.01,94.2
+CVC-ColonDB,326.png,1,15.497,97.21,94.57
+CVC-ColonDB,327.png,1,14.832,95.57,91.52
+CVC-ColonDB,328.png,1,22.106,96.52,93.27
+CVC-ColonDB,329.png,1,19.093,96.76,93.73
+CVC-ColonDB,33.png,1,5.031,96.31,92.89
+CVC-ColonDB,330.png,1,35.559,97.75,95.6
+CVC-ColonDB,331.png,1,28.168,96.62,93.46
+CVC-ColonDB,332.png,1,42.106,96.28,92.83
+CVC-ColonDB,333.png,1,22.572,96.1,92.5
+CVC-ColonDB,334.png,1,23.427,97.06,94.29
+CVC-ColonDB,335.png,1,37.457,97.68,95.47
+CVC-ColonDB,336.png,1,36.867,96.72,93.66
+CVC-ColonDB,337.png,1,38.391,97.39,94.91
+CVC-ColonDB,338.png,1,37.032,97.58,95.28
+CVC-ColonDB,339.png,1,33.562,97.96,96.0
+CVC-ColonDB,34.png,1,6.474,92.44,85.93
+CVC-ColonDB,340.png,1,27.571,96.56,93.34
+CVC-ColonDB,341.png,1,0.435,88.77,79.81
+CVC-ColonDB,342.png,1,0.298,88.01,78.59
+CVC-ColonDB,343.png,1,1.256,89.14,80.41
+CVC-ColonDB,344.png,1,1.061,90.43,82.54
+CVC-ColonDB,345.png,1,0.8,89.65,81.24
+CVC-ColonDB,346.png,1,2.001,84.52,73.19
+CVC-ColonDB,347.png,1,2.386,89.31,80.69
+CVC-ColonDB,348.png,1,1.84,91.65,84.59
+CVC-ColonDB,349.png,1,1.45,89.04,80.25
+CVC-ColonDB,35.png,1,8.789,93.67,88.09
+CVC-ColonDB,350.png,1,1.529,88.77,79.8
+CVC-ColonDB,351.png,1,0.847,88.55,79.46
+CVC-ColonDB,352.png,1,0.816,91.95,85.1
+CVC-ColonDB,353.png,1,0.64,88.97,80.14
+CVC-ColonDB,354.png,1,0.624,90.16,82.07
+CVC-ColonDB,355.png,1,0.486,86.52,76.24
+CVC-ColonDB,356.png,1,0.464,89.83,81.53
+CVC-ColonDB,357.png,1,0.433,85.76,75.07
+CVC-ColonDB,358.png,1,0.4,92.51,86.06
+CVC-ColonDB,359.png,1,0.415,80.6,67.5
+CVC-ColonDB,36.png,1,6.694,90.63,82.87
+CVC-ColonDB,360.png,1,0.4,81.3,68.5
+CVC-ColonDB,361.png,1,3.402,88.45,79.3
+CVC-ColonDB,362.png,1,2.577,90.54,82.71
+CVC-ColonDB,363.png,1,1.81,89.11,80.36
+CVC-ColonDB,364.png,1,1.253,87.93,78.46
+CVC-ColonDB,365.png,1,1.195,90.36,82.42
+CVC-ColonDB,366.png,1,1.143,87.58,77.91
+CVC-ColonDB,367.png,1,1.193,86.68,76.49
+CVC-ColonDB,368.png,1,1.018,91.2,83.82
+CVC-ColonDB,369.png,1,0.849,89.64,81.22
+CVC-ColonDB,37.png,1,5.703,93.08,87.05
+CVC-ColonDB,370.png,1,0.789,87.61,77.95
+CVC-ColonDB,371.png,1,0.604,87.11,77.16
+CVC-ColonDB,372.png,1,0.627,84.05,72.49
+CVC-ColonDB,373.png,1,0.686,82.4,70.07
+CVC-ColonDB,374.png,1,0.719,85.47,74.62
+CVC-ColonDB,375.png,1,0.716,90.12,82.02
+CVC-ColonDB,376.png,1,0.789,81.4,68.63
+CVC-ColonDB,377.png,1,0.882,91.52,84.37
+CVC-ColonDB,378.png,1,0.807,93.64,88.04
+CVC-ColonDB,379.png,1,0.693,87.16,77.24
+CVC-ColonDB,38.png,1,7.874,95.24,90.91
+CVC-ColonDB,380.png,1,0.726,84.88,73.73
+CVC-ColonDB,39.png,1,1.345,91.71,84.69
+CVC-ColonDB,4.png,1,3.418,83.81,72.13
+CVC-ColonDB,40.png,1,3.029,94.26,89.14
+CVC-ColonDB,41.png,1,2.621,94.2,89.04
+CVC-ColonDB,42.png,1,1.88,93.83,88.37
+CVC-ColonDB,43.png,1,2.556,93.99,88.67
+CVC-ColonDB,44.png,1,1.055,91.26,83.93
+CVC-ColonDB,45.png,1,3.583,93.72,88.18
+CVC-ColonDB,46.png,1,2.226,96.3,92.87
+CVC-ColonDB,47.png,1,1.756,92.17,85.47
+CVC-ColonDB,48.png,1,2.454,96.73,93.66
+CVC-ColonDB,49.png,1,3.984,95.16,90.76
+CVC-ColonDB,5.png,1,2.701,89.16,80.45
+CVC-ColonDB,50.png,1,0.886,91.2,83.82
+CVC-ColonDB,51.png,1,0.82,93.95,88.59
+CVC-ColonDB,52.png,1,2.063,93.07,87.04
+CVC-ColonDB,53.png,1,1.41,88.99,80.17
+CVC-ColonDB,54.png,1,1.567,93.65,88.05
+CVC-ColonDB,55.png,1,1.131,93.1,87.09
+CVC-ColonDB,56.png,1,1.013,92.51,86.06
+CVC-ColonDB,57.png,1,3.31,94.34,89.28
+CVC-ColonDB,58.png,1,3.975,91.9,85.01
+CVC-ColonDB,59.png,1,3.111,93.13,87.15
+CVC-ColonDB,6.png,1,1.925,94.14,88.93
+CVC-ColonDB,60.png,1,1.778,95.45,91.3
+CVC-ColonDB,61.png,1,3.975,93.57,87.91
+CVC-ColonDB,62.png,1,14.975,97.35,94.84
+CVC-ColonDB,63.png,1,12.823,96.98,94.13
+CVC-ColonDB,64.png,1,11.405,96.35,92.96
+CVC-ColonDB,65.png,1,10.362,93.79,88.3
+CVC-ColonDB,66.png,1,7.198,95.44,91.28
+CVC-ColonDB,67.png,1,6.083,96.17,92.61
+CVC-ColonDB,68.png,1,4.883,94.3,89.22
+CVC-ColonDB,69.png,1,3.048,92.6,86.22
+CVC-ColonDB,7.png,1,2.002,92.31,85.72
+CVC-ColonDB,70.png,1,1.657,91.98,85.15
+CVC-ColonDB,71.png,1,1.846,94.44,89.47
+CVC-ColonDB,72.png,1,9.602,96.18,92.65
+CVC-ColonDB,73.png,1,5.291,96.19,92.66
+CVC-ColonDB,74.png,1,1.57,94.64,89.82
+CVC-ColonDB,75.png,1,8.816,97.22,94.6
+CVC-ColonDB,76.png,1,7.051,95.33,91.08
+CVC-ColonDB,77.png,1,2.362,90.51,82.66
+CVC-ColonDB,78.png,1,2.774,89.89,81.64
+CVC-ColonDB,79.png,1,1.649,89.13,80.38
+CVC-ColonDB,8.png,1,2.022,90.03,81.88
+CVC-ColonDB,80.png,1,1.012,88.83,79.91
+CVC-ColonDB,81.png,1,1.022,93.73,88.2
+CVC-ColonDB,82.png,1,1.08,86.06,75.54
+CVC-ColonDB,83.png,1,0.704,88.21,78.9
+CVC-ColonDB,84.png,1,1.04,90.46,82.58
+CVC-ColonDB,85.png,1,0.911,93.28,87.4
+CVC-ColonDB,86.png,1,0.937,92.41,85.9
+CVC-ColonDB,87.png,1,0.847,91.73,84.73
+CVC-ColonDB,88.png,1,0.702,92.44,85.94
+CVC-ColonDB,89.png,1,0.583,91.31,84.01
+CVC-ColonDB,9.png,1,2.159,87.38,77.59
+CVC-ColonDB,90.png,1,0.868,93.86,88.42
+CVC-ColonDB,91.png,1,0.506,89.29,80.65
+CVC-ColonDB,92.png,1,0.61,84.25,72.79
+CVC-ColonDB,93.png,1,1.837,88.28,79.01
+CVC-ColonDB,94.png,1,0.944,86.39,76.04
+CVC-ColonDB,95.png,1,1.9,91.86,84.95
+CVC-ColonDB,96.png,1,2.424,83.78,72.09
+CVC-ColonDB,97.png,1,1.964,93.66,88.08
+CVC-ColonDB,98.png,1,4.637,93.88,88.47
+CVC-ColonDB,99.png,1,6.483,95.33,91.08
+ETIS-LaribPolypDB,1.png,1,0.888,85.8,75.13
+ETIS-LaribPolypDB,10.png,1,0.87,94.23,89.09
+ETIS-LaribPolypDB,100.png,1,1.865,90.11,82.0
+ETIS-LaribPolypDB,101.png,1,1.539,95.02,90.51
+ETIS-LaribPolypDB,102.png,1,1.451,94.3,89.21
+ETIS-LaribPolypDB,103.png,1,1.809,95.07,90.6
+ETIS-LaribPolypDB,104.png,1,1.5,93.63,88.02
+ETIS-LaribPolypDB,105.png,1,7.957,96.29,92.85
+ETIS-LaribPolypDB,106.png,1,8.029,96.76,93.73
+ETIS-LaribPolypDB,107.png,1,7.804,94.21,89.05
+ETIS-LaribPolypDB,108.png,1,7.995,93.68,88.11
+ETIS-LaribPolypDB,109.png,1,7.849,95.25,90.93
+ETIS-LaribPolypDB,11.png,1,0.545,88.84,79.92
+ETIS-LaribPolypDB,110.png,1,2.707,97.16,94.48
+ETIS-LaribPolypDB,111.png,1,3.223,96.14,92.57
+ETIS-LaribPolypDB,112.png,1,1.591,96.28,92.82
+ETIS-LaribPolypDB,113.png,1,16.198,98.34,96.74
+ETIS-LaribPolypDB,114.png,1,17.236,98.27,96.61
+ETIS-LaribPolypDB,115.png,1,16.516,97.84,95.78
+ETIS-LaribPolypDB,116.png,1,23.211,97.53,95.18
+ETIS-LaribPolypDB,117.png,1,16.444,98.44,96.92
+ETIS-LaribPolypDB,118.png,1,15.617,97.44,95.0
+ETIS-LaribPolypDB,119.png,1,18.336,96.88,93.96
+ETIS-LaribPolypDB,12.png,1,0.881,90.06,81.92
+ETIS-LaribPolypDB,120.png,1,19.967,95.25,90.94
+ETIS-LaribPolypDB,121.png,1,1.086,92.12,85.4
+ETIS-LaribPolypDB,122.png,1,0.922,94.75,90.02
+ETIS-LaribPolypDB,123.png,1,0.6,93.04,86.98
+ETIS-LaribPolypDB,124.png,1,9.844,98.9,97.82
+ETIS-LaribPolypDB,125.png,1,9.795,97.81,95.71
+ETIS-LaribPolypDB,126.png,1,1.213,87.17,77.26
+ETIS-LaribPolypDB,127.png,1,1.007,95.81,91.95
+ETIS-LaribPolypDB,128.png,1,0.709,95.19,90.81
+ETIS-LaribPolypDB,129.png,1,0.734,95.9,92.13
+ETIS-LaribPolypDB,13.png,1,7.837,93.57,87.92
+ETIS-LaribPolypDB,130.png,1,0.941,94.44,89.46
+ETIS-LaribPolypDB,131.png,1,0.964,96.91,94.01
+ETIS-LaribPolypDB,132.png,1,0.726,95.72,91.79
+ETIS-LaribPolypDB,133.png,1,2.488,96.36,92.98
+ETIS-LaribPolypDB,134.png,1,1.966,95.92,92.15
+ETIS-LaribPolypDB,135.png,1,0.779,90.47,82.6
+ETIS-LaribPolypDB,136.png,1,3.484,96.52,93.27
+ETIS-LaribPolypDB,137.png,1,2.009,93.32,87.48
+ETIS-LaribPolypDB,138.png,1,0.914,89.37,80.78
+ETIS-LaribPolypDB,139.png,1,1.383,93.8,88.33
+ETIS-LaribPolypDB,14.png,1,8.963,82.09,69.62
+ETIS-LaribPolypDB,140.png,1,0.992,94.33,89.26
+ETIS-LaribPolypDB,141.png,1,0.751,96.32,92.9
+ETIS-LaribPolypDB,142.png,1,1.295,96.04,92.39
+ETIS-LaribPolypDB,143.png,1,1.57,94.47,89.52
+ETIS-LaribPolypDB,144.png,1,1.323,95.62,91.62
+ETIS-LaribPolypDB,145.png,1,1.771,92.42,85.9
+ETIS-LaribPolypDB,146.png,1,0.79,95.94,92.19
+ETIS-LaribPolypDB,147.png,1,1.616,91.59,84.48
+ETIS-LaribPolypDB,148.png,1,1.773,90.15,82.06
+ETIS-LaribPolypDB,149.png,1,1.18,93.97,88.62
+ETIS-LaribPolypDB,15.png,1,9.775,93.06,87.03
+ETIS-LaribPolypDB,150.png,1,4.204,94.61,89.76
+ETIS-LaribPolypDB,151.png,1,1.009,94.05,88.77
+ETIS-LaribPolypDB,152.png,1,1.16,91.75,84.75
+ETIS-LaribPolypDB,153.png,1,2.062,94.14,88.93
+ETIS-LaribPolypDB,154.png,1,0.94,95.04,90.55
+ETIS-LaribPolypDB,155.png,1,1.63,94.14,88.94
+ETIS-LaribPolypDB,156.png,1,0.796,95.59,91.56
+ETIS-LaribPolypDB,157.png,1,0.985,95.77,91.89
+ETIS-LaribPolypDB,158.png,1,1.162,94.17,88.99
+ETIS-LaribPolypDB,159.png,1,5.131,94.96,90.4
+ETIS-LaribPolypDB,16.png,1,9.37,85.44,74.58
+ETIS-LaribPolypDB,160.png,1,4.898,95.69,91.73
+ETIS-LaribPolypDB,161.png,1,3.473,95.87,92.06
+ETIS-LaribPolypDB,162.png,1,5.194,96.68,93.57
+ETIS-LaribPolypDB,163.png,1,5.179,96.91,94.0
+ETIS-LaribPolypDB,164.png,1,4.153,95.23,90.89
+ETIS-LaribPolypDB,165.png,1,1.287,94.75,90.02
+ETIS-LaribPolypDB,166.png,1,2.332,95.35,91.11
+ETIS-LaribPolypDB,167.png,1,2.521,95.76,91.86
+ETIS-LaribPolypDB,168.png,1,1.369,93.76,88.26
+ETIS-LaribPolypDB,169.png,1,0.62,90.71,83.0
+ETIS-LaribPolypDB,17.png,1,8.258,93.59,87.95
+ETIS-LaribPolypDB,170.png,1,0.549,84.16,72.66
+ETIS-LaribPolypDB,171.png,1,9.718,92.52,86.09
+ETIS-LaribPolypDB,172.png,1,12.635,96.08,92.46
+ETIS-LaribPolypDB,173.png,1,15.357,93.04,86.98
+ETIS-LaribPolypDB,174.png,1,7.842,46.69,30.46
+ETIS-LaribPolypDB,175.png,1,11.907,95.52,91.43
+ETIS-LaribPolypDB,176.png,1,12.124,93.94,88.57
+ETIS-LaribPolypDB,177.png,1,24.611,97.44,95.01
+ETIS-LaribPolypDB,178.png,1,19.889,95.21,90.86
+ETIS-LaribPolypDB,179.png,1,25.794,95.7,91.75
+ETIS-LaribPolypDB,18.png,1,6.577,95.11,90.68
+ETIS-LaribPolypDB,180.png,1,23.369,95.62,91.6
+ETIS-LaribPolypDB,181.png,1,28.384,96.05,92.4
+ETIS-LaribPolypDB,182.png,1,29.054,96.74,93.69
+ETIS-LaribPolypDB,183.png,1,1.993,93.45,87.71
+ETIS-LaribPolypDB,184.png,1,2.276,90.53,82.71
+ETIS-LaribPolypDB,185.png,1,2.074,95.8,91.94
+ETIS-LaribPolypDB,186.png,1,1.985,91.4,84.16
+ETIS-LaribPolypDB,187.png,1,1.921,88.69,79.68
+ETIS-LaribPolypDB,188.png,1,2.176,89.13,80.39
+ETIS-LaribPolypDB,189.png,1,2.533,93.05,87.0
+ETIS-LaribPolypDB,19.png,1,2.209,92.2,85.53
+ETIS-LaribPolypDB,190.png,1,4.112,95.91,92.14
+ETIS-LaribPolypDB,191.png,1,0.106,91.65,84.58
+ETIS-LaribPolypDB,192.png,1,0.134,93.75,88.24
+ETIS-LaribPolypDB,193.png,1,0.112,92.26,85.64
+ETIS-LaribPolypDB,194.png,1,0.197,93.18,87.22
+ETIS-LaribPolypDB,195.png,1,0.113,90.2,82.14
+ETIS-LaribPolypDB,196.png,1,0.134,94.87,90.24
+ETIS-LaribPolypDB,2.png,1,0.894,87.31,77.47
+ETIS-LaribPolypDB,20.png,1,1.536,78.26,64.29
+ETIS-LaribPolypDB,21.png,1,4.178,96.6,93.43
+ETIS-LaribPolypDB,22.png,1,1.637,82.06,69.58
+ETIS-LaribPolypDB,23.png,1,0.42,95.33,91.08
+ETIS-LaribPolypDB,24.png,1,0.397,91.72,84.71
+ETIS-LaribPolypDB,25.png,1,4.311,94.75,90.02
+ETIS-LaribPolypDB,26.png,1,4.15,94.87,90.24
+ETIS-LaribPolypDB,27.png,1,4.36,95.83,91.99
+ETIS-LaribPolypDB,28.png,1,4.622,91.17,83.78
+ETIS-LaribPolypDB,29.png,1,4.155,94.79,90.09
+ETIS-LaribPolypDB,3.png,1,0.823,88.89,80.0
+ETIS-LaribPolypDB,30.png,1,4.114,94.48,89.55
+ETIS-LaribPolypDB,31.png,1,3.312,94.56,89.67
+ETIS-LaribPolypDB,32.png,1,6.901,96.95,94.09
+ETIS-LaribPolypDB,33.png,1,6.32,96.91,94.0
+ETIS-LaribPolypDB,34.png,1,8.579,95.95,92.21
+ETIS-LaribPolypDB,35.png,1,4.398,94.53,89.62
+ETIS-LaribPolypDB,36.png,1,0.949,95.88,92.08
+ETIS-LaribPolypDB,37.png,1,1.859,96.19,92.65
+ETIS-LaribPolypDB,38.png,1,1.784,95.89,92.11
+ETIS-LaribPolypDB,39.png,1,1.851,93.97,88.62
+ETIS-LaribPolypDB,4.png,1,0.852,87.71,78.11
+ETIS-LaribPolypDB,40.png,1,3.625,94.75,90.03
+ETIS-LaribPolypDB,41.png,1,4.163,96.27,92.8
+ETIS-LaribPolypDB,42.png,1,1.648,96.85,93.89
+ETIS-LaribPolypDB,43.png,3,6.387,94.13,88.91
+ETIS-LaribPolypDB,44.png,3,5.534,94.23,89.1
+ETIS-LaribPolypDB,45.png,3,5.053,94.49,89.55
+ETIS-LaribPolypDB,46.png,3,5.028,92.45,85.95
+ETIS-LaribPolypDB,47.png,3,4.29,90.99,83.47
+ETIS-LaribPolypDB,48.png,3,5.731,90.53,82.7
+ETIS-LaribPolypDB,49.png,1,2.02,96.0,92.31
+ETIS-LaribPolypDB,5.png,1,0.741,89.08,80.31
+ETIS-LaribPolypDB,50.png,1,1.962,94.78,90.07
+ETIS-LaribPolypDB,51.png,1,1.955,94.57,89.7
+ETIS-LaribPolypDB,52.png,1,12.596,97.83,95.76
+ETIS-LaribPolypDB,53.png,1,0.754,95.49,91.37
+ETIS-LaribPolypDB,54.png,1,1.438,96.78,93.76
+ETIS-LaribPolypDB,55.png,1,2.158,93.71,88.17
+ETIS-LaribPolypDB,56.png,1,2.052,94.07,88.8
+ETIS-LaribPolypDB,57.png,1,0.778,90.61,82.84
+ETIS-LaribPolypDB,58.png,1,0.745,92.93,86.8
+ETIS-LaribPolypDB,59.png,1,4.128,97.41,94.94
+ETIS-LaribPolypDB,6.png,1,0.862,89.27,80.62
+ETIS-LaribPolypDB,60.png,1,0.323,92.72,86.42
+ETIS-LaribPolypDB,61.png,1,4.733,95.91,92.15
+ETIS-LaribPolypDB,62.png,1,4.171,95.3,91.02
+ETIS-LaribPolypDB,63.png,1,16.695,98.59,97.22
+ETIS-LaribPolypDB,64.png,1,15.915,96.79,93.79
+ETIS-LaribPolypDB,65.png,1,3.902,94.45,89.47
+ETIS-LaribPolypDB,66.png,1,17.544,97.52,95.16
+ETIS-LaribPolypDB,67.png,1,3.623,95.6,91.57
+ETIS-LaribPolypDB,68.png,1,1.728,97.34,94.81
+ETIS-LaribPolypDB,69.png,1,0.433,84.46,73.09
+ETIS-LaribPolypDB,7.png,1,0.825,89.43,80.89
+ETIS-LaribPolypDB,70.png,1,0.235,85.62,74.86
+ETIS-LaribPolypDB,71.png,1,0.666,86.34,75.97
+ETIS-LaribPolypDB,72.png,1,0.497,79.16,65.51
+ETIS-LaribPolypDB,73.png,1,0.307,81.31,68.51
+ETIS-LaribPolypDB,74.png,1,0.578,83.25,71.3
+ETIS-LaribPolypDB,75.png,1,0.742,96.29,92.85
+ETIS-LaribPolypDB,76.png,1,0.447,92.2,85.53
+ETIS-LaribPolypDB,77.png,1,0.372,94.25,89.13
+ETIS-LaribPolypDB,78.png,1,0.25,93.39,87.61
+ETIS-LaribPolypDB,79.png,1,0.308,83.71,71.98
+ETIS-LaribPolypDB,8.png,1,0.903,91.55,84.42
+ETIS-LaribPolypDB,80.png,1,0.995,95.0,90.47
+ETIS-LaribPolypDB,81.png,1,8.811,97.93,95.94
+ETIS-LaribPolypDB,82.png,1,2.904,96.45,93.14
+ETIS-LaribPolypDB,83.png,1,6.915,96.64,93.5
+ETIS-LaribPolypDB,84.png,1,8.096,96.84,93.87
+ETIS-LaribPolypDB,85.png,1,5.726,96.27,92.81
+ETIS-LaribPolypDB,86.png,1,2.943,96.2,92.68
+ETIS-LaribPolypDB,87.png,1,6.976,95.82,91.98
+ETIS-LaribPolypDB,88.png,1,5.263,90.32,82.35
+ETIS-LaribPolypDB,89.png,1,0.331,92.43,85.92
+ETIS-LaribPolypDB,9.png,1,0.579,91.22,83.86
+ETIS-LaribPolypDB,90.png,1,0.503,93.67,88.09
+ETIS-LaribPolypDB,91.png,1,5.801,95.2,90.84
+ETIS-LaribPolypDB,92.png,1,3.463,96.02,92.35
+ETIS-LaribPolypDB,93.png,1,0.975,92.06,85.29
+ETIS-LaribPolypDB,94.png,1,0.733,87.58,77.91
+ETIS-LaribPolypDB,95.png,1,0.557,91.07,83.6
+ETIS-LaribPolypDB,96.png,1,0.515,92.29,85.69
+ETIS-LaribPolypDB,97.png,1,0.651,93.46,87.72
+ETIS-LaribPolypDB,98.png,1,0.829,94.34,89.29
+ETIS-LaribPolypDB,99.png,1,1.859,92.96,86.85

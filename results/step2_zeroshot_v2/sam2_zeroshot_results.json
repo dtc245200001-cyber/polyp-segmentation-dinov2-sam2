@@ -1,0 +1,121 @@
+{
+  "Val (171)": {
+    "n_images": 171,
+    "mDice": 94.66,
+    "mIoU": 90.28,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 166,
+        "mDice": 94.67,
+        "mIoU": 90.31
+      },
+      "2plus_box": {
+        "n_images": 5,
+        "mDice": 94.36,
+        "mIoU": 89.37
+      }
+    }
+  },
+  "Kvasir": {
+    "n_images": 100,
+    "mDice": 93.9,
+    "mIoU": 89.09,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 88,
+        "mDice": 94.08,
+        "mIoU": 89.46
+      },
+      "2plus_box": {
+        "n_images": 12,
+        "mDice": 92.59,
+        "mIoU": 86.38
+      }
+    }
+  },
+  "CVC-ClinicDB": {
+    "n_images": 62,
+    "mDice": 94.26,
+    "mIoU": 89.26,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 57,
+        "mDice": 94.5,
+        "mIoU": 89.68
+      },
+      "2plus_box": {
+        "n_images": 5,
+        "mDice": 91.55,
+        "mIoU": 84.42
+      }
+    }
+  },
+  "CVC-300": {
+    "n_images": 60,
+    "mDice": 93.49,
+    "mIoU": 87.94,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 60,
+        "mDice": 93.49,
+        "mIoU": 87.94
+      },
+      "2plus_box": {
+        "n_images": 0,
+        "mDice": null,
+        "mIoU": null
+      }
+    }
+  },
+  "CVC-ColonDB": {
+    "n_images": 380,
+    "mDice": 92.19,
+    "mIoU": 85.96,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 380,
+        "mDice": 92.19,
+        "mIoU": 85.96
+      },
+      "2plus_box": {
+        "n_images": 0,
+        "mDice": null,
+        "mIoU": null
+      }
+    }
+  },
+  "ETIS-LaribPolypDB": {
+    "n_images": 196,
+    "mDice": 93.32,
+    "mIoU": 87.82,
+    "n_skipped_no_box": 0,
+    "by_boxes": {
+      "1_box": {
+        "n_images": 190,
+        "mDice": 93.34,
+        "mIoU": 87.86
+      },
+      "2plus_box": {
+        "n_images": 6,
+        "mDice": 92.8,
+        "mIoU": 86.61
+      }
+    }
+  },
+  "_mean_5_test": {
+    "mean_of_sets": {
+      "mDice": 93.43,
+      "mIoU": 88.01
+    },
+    "weighted_by_images": {
+      "n_images": 798,
+      "mDice": 92.94,
+      "mIoU": 87.21
+    }
+  }
+}
