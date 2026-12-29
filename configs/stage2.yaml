@@ -1,0 +1,38 @@
+# Stage 2: Fine-tune SAM 2 Prompt Encoder + Mask Decoder (Loss 2) voi Dual Prompt tu Adapter
+seed: 42
+
+data:
+  train_image_dir: null
+  train_mask_dir: null
+  train_list: splits/train_list.txt
+  val_list: splits/val_list.txt
+  image_size_sam2: 1024
+  image_size_dinov2: 518
+
+model:
+  dinov2_checkpoint: dinov2_vitb14
+  sam2_checkpoint: sam2.1_hiera_small
+  adapter_checkpoint: null
+  detach_dense_mask: false
+
+box_prompt:
+  sigmoid_threshold: null   # do tren tap val
+  min_area: null
+  padding: null
+
+loss:
+  loss1_weight: 0.5
+  loss2_weight: 1.0
+
+train:
+  epochs: null
+  batch_size: null
+  lr_prompt_encoder: null
+  lr_mask_decoder: null
+  fp16: true
+  resume_from: null
+  box_noise: true   # tron GT Box nhieu va Predicted Box
+
+output:
+  checkpoint_dir: outputs/checkpoints/stage2
+  log_dir: outputs/logs/stage2

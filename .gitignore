@@ -1,0 +1,8 @@
+TrainDataset/
+TestDataset/
+*.zip
+outputs/
+checkpoints/
+old_splits/
+__pycache__/
+*.pyc

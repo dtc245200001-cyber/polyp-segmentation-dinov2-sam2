@@ -1,0 +1,25 @@
+# Stage 1: Train Adapter (DINOv2 frozen) voi Loss 1 (Dice + BCE)
+seed: 42
+
+data:
+  train_image_dir: null
+  train_mask_dir: null
+  train_list: splits/train_list.txt
+  val_list: splits/val_list.txt
+  image_size_dinov2: 518
+
+model:
+  dinov2_checkpoint: dinov2_vitb14
+  adapter:
+    logit_size: 256
+
+train:
+  epochs: null
+  batch_size: null
+  lr: null
+  fp16: true
+  resume_from: null
+
+output:
+  checkpoint_dir: outputs/checkpoints/stage1
+  log_dir: outputs/logs/stage1

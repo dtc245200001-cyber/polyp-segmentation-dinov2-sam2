@@ -1,0 +1,25 @@
+seed: 42
+
+data:
+  test_sets:
+    CVC-300: null
+    CVC-ClinicDB: null
+    CVC-ColonDB: null
+    ETIS-LaribPolypDB: null
+    Kvasir: null
+  image_size_sam2: 1024
+  image_size_dinov2: 518
+
+model:
+  dinov2_checkpoint: dinov2_vitb14
+  sam2_checkpoint: sam2.1_hiera_small
+  adapter_checkpoint: null
+  stage2_checkpoint: null
+
+box_prompt:
+  sigmoid_threshold: null   # gia tri da do tren val, KHONG do lai tren test
+
+output:
+  results_dir: outputs/logs/eval
+  visualization_dir: outputs/visualizations
+  num_visualization_samples: null
