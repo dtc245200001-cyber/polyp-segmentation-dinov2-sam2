@@ -1,22 +1,28 @@
 # Stage 1: Train Adapter (DINOv2 frozen) voi Loss 1 (Dice + BCE)
+# Co the ghi de bang co dong lenh (xem src/train/train_stage1.py).
 seed: 42
 
 data:
-  train_image_dir: null
-  train_mask_dir: null
+  train_image_dir: null   # vi du: TrainDataset/TrainDataset/image
+  train_mask_dir: null    # vi du: TrainDataset/TrainDataset/masks
   train_list: splits/train_list.txt
   val_list: splits/val_list.txt
   image_size_dinov2: 518
 
 model:
   dinov2_checkpoint: dinov2_vitb14
+  head_type: adapter      # adapter | linear (linear = moc san de so sanh)
   adapter:
     logit_size: 256
 
 train:
-  epochs: null
-  batch_size: null
-  lr: null
+  epochs: 30
+  batch_size: 8
+  lr: 1.0e-4
+  weight_decay: 1.0e-2
+  warmup_epochs: 1
+  patience: 8             # dung som theo Dice heatmap tren val
+  num_workers: 2
   fp16: true
   resume_from: null
 
